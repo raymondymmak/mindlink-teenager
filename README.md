@@ -2,6 +2,12 @@
 
 Created by Raymond Mak and the MindLink team.
 
+## Watch the pitch (44s)
+
+https://github.com/user-attachments/assets/4514dd0f-28f9-4400-9593-54e1fc5d53e0
+
+Can't see the player? [Watch the video](https://github.com/user-attachments/assets/4514dd0f-28f9-4400-9593-54e1fc5d53e0)
+
 ## Overview
 
 MindLink is a mobile application designed to serve as a compassionate and supportive mental wellness assistant specifically for Hong Kong teenagers. It helps teenagers articulate symptoms and helps psychiatrists understand them. Test it out at [raymondymmak-mindlink.expo.app](https://raymondymmak-mindlink.expo.app).
